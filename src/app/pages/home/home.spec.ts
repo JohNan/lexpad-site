@@ -51,7 +51,7 @@ describe('Home', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     const expectedCards = [
       'Instant Multi-Tab Scratchpad',
-      '16+ Polyglot Syntax Grammars',
+      '18+ Polyglot Syntax Grammars',
       'Split-Screen GFM Markdown',
       'Regex Search & Capture Replace',
       'RFC 3986 URL & Query Splitter',
@@ -62,6 +62,7 @@ describe('Home', () => {
       '100% Local & Biometric Lock',
       'Native in 5 Languages',
       'LexPad Pro Studio Toolkit',
+      'Typst Compiler Add-on',
     ];
 
     for (const card of expectedCards) {
