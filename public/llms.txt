@@ -7,9 +7,10 @@ LexPad is a high-speed, production-grade Material 3 Android scratchpad, file vie
 *   **Modular Clean Architecture & Unidirectional Data Flow (UDF):** Built with strict separation of concerns into standalone reusable modules published as Maven artifacts:
     *   **`:editor-core` (`io.github.johnan:editor-core`):** Pure Kotlin JVM library (`kotlin("jvm")`) with zero Android SDK or Compose dependencies. Houses high-performance lexers, search engines, parser ASTs, and text manipulation tools. Can be embedded in server, desktop, or command-line Kotlin toolchains.
     *   **`:editor-ui` (`io.github.johnan:editor-ui`):** Reusable Android Jetpack Compose UI component library. Has zero Koin, Room, Billing, or app-navigation dependencies, allowing sibling applications (such as Nanzen's `ssh-app-poc` / `ssh-client`) to directly embed the editor, gutter, symbol toolbar, and Markdown preview surfaces.
-    *   **`:app` (`com.johnan.lexpad`):** Android application module orchestrating Room database metadata, DataStore preferences, Storage Access Framework (SAF) file streaming, BiometricPrompt authentication, and Google Play In-App Billing/Updates.
+    *   **`:app` (`com.johnan.lexpad`):** Android application module orchestrating Room database metadata, DataStore preferences, Storage Access Framework (SAF) file streaming, BiometricPrompt authentication, native Typst preview UI, and Google Play In-App Billing/Updates.
+    *   **`:feature_typst` (On-Demand Play Feature Delivery Dynamic Module):** Standalone dynamic feature split packaging LexPad's first-party Rust JNI Typst 0.15 compiler (`liblexpad_typst.so`, `0 MB` base APK overhead). Published libraries `:editor-core` and `:editor-ui` do **not** include or depend on Typst runtime or UI components.
 *   **Polyglot Syntax Engine (`SyntaxLexer` & `LanguageDetector`):**
-    *   Custom deterministic token lexer supporting 16+ syntax grammars: Kotlin, Java, Python, JavaScript, TypeScript, HTML, CSS, JSON, XML, YAML, Markdown, SQL, Shell/Bash, Rust, Go, and C/C++.
+    *   Custom deterministic token lexer supporting 18+ syntax grammars: Kotlin, Java, Python, JavaScript, TypeScript, HTML, CSS, JSON, XML, SVG, YAML, TOML, CSV/TSV, Markdown, Typst (`.typ`), SQL, Shell/Bash, Rust, Go, and C/C++.
     *   Automated language detection analyzing file extensions and paste content heuristics.
     *   Memory-efficient `BitSet` non-overlapping span safety ensuring highlighting spans never collide or cause unbounded memory allocations.
 *   **Instant Multi-Tab Scratchpad & Native File System (SAF):**
@@ -48,7 +49,16 @@ LexPad is a high-speed, production-grade Material 3 Android scratchpad, file vie
 ### 6. LexPad Pro Toolkit
 *   **Studio Color Palettes:** High-contrast professional developer palettes including Dracula, Nord Dark, Solarized, and Electric Indigo & Obsidian Slate.
 *   **Advanced Regex & Utilities Unlock:** Unrestricted regex capture-group batch replacement, advanced multi-line URL query editing, and automated JSON payload repair.
-*   **Flexible Licensing:** Available via Google Play In-App Purchases as either a lifetime unlock (`pro_version_unlock`) or monthly subscription (`pro_subscription_monthly`).
+*   **Flexible Licensing:** LexPad Pro is available via Google Play In-App Purchases as either a lifetime unlock (`pro_version_unlock`) or monthly subscription (`pro_subscription_monthly`).
+
+### 7. Encodings, Line Endings, Invisibles, BiDi & Inline Math
+*   **Free Phase 1 Utilities:** Separate input/output charset selection with BOM auto-detection and pre-save lossy conversion warnings, per-tab `LF`/`CRLF`/`CR` line-ending preservation, and 3-state control/BiDi/whitespace visualization.
+*   **Pro BiDi & Font Fallback:** Per-tab text direction overrides (`Auto`/`LTR`/`RTL`), BiDi isolate quick-insert palette, Trojan Source override highlighting, and user-imported `.ttf`/`.otf`/`.ttc` fonts mapped to custom Unicode ranges.
+*   **Pro Markdown Inline Math:** Keystroke-triggered Math Mode inside `$...$` and native Jetpack Compose rendering for inline `$...$` and display `$$...$$` formulas (zero WebView).
+
+### 8. Typst Compiler Add-on (Standalone Paid One-Time Purchase)
+*   **Free Editing & Highlighting:** `.typ` syntax highlighting and detection in `:editor-core` are free for everyone.
+*   **Optional On-Demand Module (`typst_compiler_unlock`):** Separate one-time purchase (independent of LexPad Pro) delivered via Google Play Feature Delivery (`:feature_typst`, `0 MB` base app overhead) with a sandboxed first-party Rust JNI compiler (`typst` 0.15.1, `typst-render`, `typst-pdf`), paginated native preview, clickable diagnostics, and SAF vector PDF export.
 
 ## Technical Specifications
 

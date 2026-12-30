@@ -33,7 +33,7 @@ describe('Features', () => {
     expect(compiled.textContent).toContain(
       'Polyglot Code Engine (:editor-core)',
     );
-    expect(compiled.textContent).toContain('16+ Syntax Grammars');
+    expect(compiled.textContent).toContain('18+ Syntax Grammars');
     expect(compiled.textContent).toContain('Paste Content Heuristics');
     expect(compiled.textContent).toContain(
       'Viewport-Culled Line Gutter & Undo/Redo',
@@ -97,6 +97,30 @@ describe('Features', () => {
     expect(compiled.textContent).toContain('Multi-Line URL & JSON Power Tools');
     expect(compiled.textContent).toContain(
       'Biometric App Lock & Adaptive Split-Screen',
+    );
+    expect(compiled.textContent).toContain(
+      'Markdown Inline Math & Native Renderer',
+    );
+    expect(compiled.textContent).toContain(
+      'BiDi / LTR Helpers & Custom Font Fallback',
+    );
+  });
+
+  it('should render Encodings and Typst Compiler Add-on categories', () => {
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.textContent).toContain(
+      'Encodings, Line Endings & Invisibles (Free)',
+    );
+    expect(compiled.textContent).toContain(
+      'Input / Output Charset Conversion',
+    );
+    expect(compiled.textContent).toContain('Typst Compiler Add-on (Standalone)');
+    expect(compiled.textContent).toContain('0 MB Base App Overhead');
+    expect(compiled.textContent).toContain(
+      'Offline Typst 0.15 Preview & Diagnostics',
+    );
+    expect(compiled.textContent).toContain(
+      'Vector PDF Export (Separate Purchase)',
     );
   });
 });

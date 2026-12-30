@@ -32,7 +32,7 @@ export class SeoService {
         const title = data['title'] || 'LexPad — Android File, Code & Markdown Editor';
         const description =
           data['description'] ||
-          'Material 3 Android scratchpad, file viewer, and code/Markdown editor with 16+ syntax grammars, split-screen GFM preview, regex search & replace, and URL/JSON developer utilities.';
+          'Material 3 Android scratchpad, file viewer, and code/Markdown/Typst editor with 18+ syntax grammars, split-screen GFM & inline math preview, custom encodings, BiDi tools, and optional offline Typst PDF export.';
 
         this.titleService.setTitle(title);
         this.metaService.updateTag({ name: 'description', content: description });

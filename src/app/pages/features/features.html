@@ -14,8 +14,8 @@
     <div class="features-grid">
       <app-feature-card
         icon="code"
-        title="16+ Syntax Grammars"
-        description="Deterministic token lexer in pure Kotlin JVM (:editor-core) supporting Kotlin, Java, Python, JavaScript, TypeScript, HTML, CSS, JSON, XML, YAML, Markdown, SQL, Shell, Rust, Go, and C/C++ with BitSet non-overlapping span safety."
+        title="18+ Syntax Grammars"
+        description="Deterministic token lexer in pure Kotlin JVM (:editor-core) supporting Kotlin, Java, Python, JavaScript, TypeScript, HTML, CSS, JSON, XML, SVG, YAML, TOML, CSV/TSV, Markdown, Typst (.typ), SQL, Shell, Rust, Go, and C/C++ with BitSet non-overlapping span safety."
       ></app-feature-card>
       <app-feature-card
         icon="auto_fix_high"
@@ -161,6 +161,66 @@
         icon="fingerprint"
         title="Biometric App Lock & Adaptive Split-Screen"
         description="Protect private notes and sensitive code behind hardware-backed BiometricPrompt authentication, plus permanent side-by-side Markdown split view across all orientations."
+      ></app-feature-card>
+      <app-feature-card
+        icon="functions"
+        title="Markdown Inline Math & Native Renderer"
+        description="Keystroke-triggered Math Mode converts LaTeX/UnicodeMath tokens live inside $...$ and renders inline and display $$...$$ formulas natively in Jetpack Compose without WebView."
+      ></app-feature-card>
+      <app-feature-card
+        icon="translate"
+        title="BiDi / LTR Helpers & Custom Font Fallback"
+        description="Per-tab text direction overrides, BiDi isolate quick-insert, Trojan Source override warnings, and user-imported .ttf/.otf/.ttc fonts mapped to custom Unicode ranges."
+      ></app-feature-card>
+    </div>
+  </section>
+
+  <!-- Category 7: Encodings, Line Endings & Invisibles (Free) -->
+  <section class="feature-category-section">
+    <div class="category-title">
+      <span class="material-icons" aria-hidden="true">text_format</span>
+      <h2>Encodings, Line Endings &amp; Invisibles (Free)</h2>
+    </div>
+    <div class="features-grid">
+      <app-feature-card
+        icon="sync_alt"
+        title="Input / Output Charset Conversion"
+        description="Independent reopen and save encodings across JVM charsets with BOM/UTF-8 auto-detection, BOM toggles, and pre-save lossy conversion warnings."
+      ></app-feature-card>
+      <app-feature-card
+        icon="keyboard_return"
+        title="Per-Tab Line Endings (LF / CRLF / CR)"
+        description="Auto-detect and persist per-tab EOL markers with one-tap conversion and exact byte serialization on external SAF saves."
+      ></app-feature-card>
+      <app-feature-card
+        icon="visibility"
+        title="Control, BiDi & Whitespace Markers"
+        description="3-state editor visualization for C0/DEL control pictures, invisible Unicode/BiDi format characters, spaces, tabs, and line endings."
+      ></app-feature-card>
+    </div>
+  </section>
+
+  <!-- Category 8: On-Demand Typst Compiler Add-on (Standalone) -->
+  <section class="feature-category-section">
+    <div class="category-title">
+      <span class="material-icons" aria-hidden="true">picture_as_pdf</span>
+      <h2>Typst Compiler Add-on (Standalone)</h2>
+    </div>
+    <div class="features-grid">
+      <app-feature-card
+        icon="extension"
+        title="0 MB Base App Overhead"
+        description="Delivered via Google Play Feature Delivery (:feature_typst) as an on-demand dynamic module. Reusable :editor-core and :editor-ui libraries stay completely free of Typst dependencies."
+      ></app-feature-card>
+      <app-feature-card
+        icon="preview"
+        title="Offline Typst 0.15 Preview & Diagnostics"
+        description="First-party sandboxed Rust JNI compiler powered by upstream typst, typst-render, and typst-pdf with paginated preview, pinch zoom, and clickable line/column diagnostics."
+      ></app-feature-card>
+      <app-feature-card
+        icon="file_download"
+        title="Vector PDF Export (Separate Purchase)"
+        description="Free .typ editing and syntax highlighting for all users. Optional standalone one-time purchase unlocks live rendering and SAF vector PDF export without requiring LexPad Pro."
       ></app-feature-card>
     </div>
   </section>
