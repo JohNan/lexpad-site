@@ -70,4 +70,11 @@
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
     gap: 1.5rem;
   }
+
+  .trademark-note {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: var(--color-on-background);
+    opacity: 0.72;
+  }
 }

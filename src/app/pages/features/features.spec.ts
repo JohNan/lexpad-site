@@ -122,5 +122,8 @@ describe('Features', () => {
     expect(compiled.textContent).toContain(
       'Vector PDF Export (Separate Purchase)',
     );
+    expect(compiled.textContent).toContain(
+      'Typst is a trademark of Typst GmbH. LexPad is an independent application and is not affiliated with or endorsed by Typst GmbH.',
+    );
   });
 });

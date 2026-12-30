@@ -59,6 +59,7 @@ LexPad is a high-speed, production-grade Material 3 Android scratchpad, file vie
 ### 8. Typst Compiler Add-on (Standalone Paid One-Time Purchase)
 *   **Free Editing & Highlighting:** `.typ` syntax highlighting and detection in `:editor-core` are free for everyone.
 *   **Optional On-Demand Module (`typst_compiler_unlock`):** Separate one-time purchase (independent of LexPad Pro) delivered via Google Play Feature Delivery (`:feature_typst`, `0 MB` base app overhead) with a sandboxed first-party Rust JNI compiler (`typst` 0.15.1, `typst-render`, `typst-pdf`), paginated native preview, clickable diagnostics, and SAF vector PDF export.
+*   **Trademark Notice:** Typst is a trademark of Typst GmbH. LexPad is an independent application and is not affiliated with or endorsed by Typst GmbH.
 
 ## Technical Specifications
 
