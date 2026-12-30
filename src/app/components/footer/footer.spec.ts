@@ -69,4 +69,12 @@ describe('Footer', () => {
       `${component.currentYear} Nanzen — LexPad`,
     );
   });
+
+  it('should render Typst trademark non-affiliation notice', () => {
+    const trademarkElement =
+      fixture.nativeElement.querySelector('.footer-trademark');
+    expect(trademarkElement.textContent).toContain(
+      'Typst is a trademark of Typst GmbH. LexPad is not affiliated with or endorsed by Typst GmbH.',
+    );
+  });
 });
